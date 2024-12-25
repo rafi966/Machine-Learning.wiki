@@ -1,8 +1,7 @@
 Linear regression is a statistical technique used to find the relationship between variables. In an ML context, linear regression finds the relationship between features and a label.
 
 For example, suppose we want to predict a car's fuel efficiency in miles per gallon based on how heavy the car is, and we have the following dataset:
-image
-
+![image](https://github.com/user-attachments/assets/760fdae6-7c93-4e76-8528-fc8e47ceeb69)
 
 If we plotted these points, we'd get the following graph:
 
