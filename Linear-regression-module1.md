@@ -23,7 +23,7 @@ In algebraic terms, the model would be defined as y= mx+b.
  m is the slope of the line.
  x is pounds—our input value.
  b  is the y-intercept.
-In ML, we write the equation for a linear regression model as follows:![Uploading Screenshot 2024-12-25 113546.png…]()  
+In ML, we write the equation for a linear regression model as follows: 
    y' = b + w₁x₁ 
 
 
