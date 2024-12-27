@@ -52,7 +52,7 @@ Log Loss
 Regularization in logistic regression
 [Regularization](https://developers.google.com/machine-learning/glossary#regularization), a mechanism for penalizing model complexity during training, is extremely important in logistic regression modeling. Without regularization, the asymptotic nature of logistic regression would keep driving loss towards 0 in cases where the model has a large number of features. Consequently, most logistic regression models use one of the following two strategies to decrease model complexity:
 
-[L2 regularization](https://developers.google.com/machine-learning/crash-course/overfitting/regularization)
-[Early stopping](https://developers.google.com/machine-learning/crash-course/overfitting/regularization#early_stopping_an_alternative_to_complexity-based_regularization): Limiting the number of training steps to halt training while loss is still decreasing.
+* [L2 regularization](https://developers.google.com/machine-learning/crash-course/overfitting/regularization)
+* [Early stopping](https://developers.google.com/machine-learning/crash-course/overfitting/regularization#early_stopping_an_alternative_to_complexity-based_regularization): Limiting the number of training steps to halt training while loss is still decreasing.
 
 
